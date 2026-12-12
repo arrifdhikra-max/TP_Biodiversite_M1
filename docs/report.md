@@ -1,19 +1,27 @@
-# Practical-Session Report: Plant Memory and Environmental Stress
+#Practical-Session Report
 
-## Completed Tasks
-- Created and verified a GitHub account.
-- Created the repository and wrote `README.md`.
-- Created `data/README.md` and added `data/observations.csv`.
+Completed Tasks
 
-## Description of the Topic and Observations
-Plants exposed to environmental stress (such as drought or salinity) can retain stress memory through epigenetic, metabolic, and physiological mechanisms, influencing later responses. The dataset compares three treatments across two stress conditions (`Drought` and `Salinity`).
+- Created a GitHub account.
+- Created a repository.
+- Wrote the README.
+- Uploaded the CSV file.
+- Updated the data description.
+- Corrected the biodiversity data.
 
-## Results
-- Under `Drought`: 10 + 18 + 16 = 44.
-- Under `Salinity`: 9 + 13 + 17 = 39.
+Description of the Observations
 
-## Conclusion
-This project demonstrates how to document, share, and track changes of a biological dataset and report using GitHub.
+The dataset includes two sites and three species.
+
+Results
+
+Site_A contains 27 observed individuals.
+Site_B contains 31 observed individuals.
+
+Conclusion
+
+This project allows us to share data and keep a record of changes. 
+
 ## Review Questions
 
 1. **What is the difference between an account and a repository?**  
