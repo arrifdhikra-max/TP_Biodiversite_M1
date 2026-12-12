@@ -9,7 +9,7 @@
 Plants exposed to environmental stress (such as drought or salinity) can retain stress memory through epigenetic, metabolic, and physiological mechanisms, influencing later responses. The dataset compares three treatments across two stress conditions (`Drought` and `Salinity`).
 
 ## Results
-- Under `Drought`: 10 + 18 + 14 = 42.
+- Under `Drought`: 10 + 18 + 16 = 44.
 - Under `Salinity`: 9 + 13 + 17 = 39.
 
 ## Conclusion
