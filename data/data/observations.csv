@@ -1,0 +1,7 @@
+treatment,stress_condition,response_score
+Control_NoStress,Drought,10
+Primed_Drought,Drought,18
+Primed_Salinity,Drought,14
+Control_NoStress,Salinity,9
+Primed_Drought,Salinity,13
+Primed_Salinity,Salinity,17
