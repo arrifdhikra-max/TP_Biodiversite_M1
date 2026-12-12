@@ -1,7 +1,7 @@
-treatment,stress_condition,response_score
-Control_NoStress,Drought,10
-Primed_Drought,Drought,18
-Primed_Salinity,Drought,16
-Control_NoStress,Salinity,9
-Primed_Drought,Salinity,13
-Primed_Salinity,Salinity,17
+site,species,number_of_individuals
+Site_A,Species_1,12
+Site_A,Species_2,8
+Site_A,Species_3,5
+Site_B,Species_1,7
+Site_B,Species_2,15
+Site_B,Species_3,9
