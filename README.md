@@ -16,14 +16,15 @@ Organisation
 Authors
 
 Speciality: Plant Ecophysiology and Development (M1 PED)
+
 Level: Master 1 SNV
+
 Academic Year: 2026–2027
 
 Project Status
 
-The data and report have been checked and updated.
+The project is in progress.
 
 Note
 
 The data are fictional and intended for teaching purposes only.
-
