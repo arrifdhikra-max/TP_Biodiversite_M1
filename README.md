@@ -28,3 +28,6 @@ The project is in progress.
 Note
 
 The data are fictional and intended for teaching purposes only.
+Collaboration
+
+This project was reviewed and updated collaboratively by Master 1 PED students.
