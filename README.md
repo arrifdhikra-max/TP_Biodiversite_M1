@@ -1,23 +1,29 @@
+Biodiversity Practical Session - Master 1 SNV
 
-Educational proje# Plant Memory: Can Plants Remember Environmental Stress?
+Objective
 
-## Objective
-Learn to publish, document, and update a scientific project on GitHub using a topic on plant stress memory.
+Learn to publish, document and update a scientific project on GitHub.
 
-## Question
-Can plants retain information from a prior environmental stress to respond more effectively to future stress?
+Data
 
-## Data & Mechanisms
-The project explores plant responses to environmental stress (drought, salinity, temperature) and mechanisms of plant memory (epigenetic, metabolic/proteomic, and physiological).
+The project uses fictional observations of three species at two sites.
 
-## Organisation
-- `data/`: observation data and variable descriptions
-- `docs/`: practical-session report
+Organisation
 
-## Authors
-- Speciality: Plant Ecophysiology and Development
-  
+- data/ : observation data
+- docs/ : practical-session report
 
-## Note
-The data and examples in this practical session are for educational purposes only.
+Authors
+
+Speciality: Plant Ecophysiology and Development (M1 PED)
+Level: Master 1 SNV
+Academic Year: 2026–2027
+
+Project Status
+
+The data and report have been checked and updated.
+
+Note
+
+The data are fictional and intended for teaching purposes only.
 
